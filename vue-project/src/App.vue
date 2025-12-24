@@ -8,10 +8,10 @@ import { RouterLink, RouterView } from 'vue-router';
       <div class="navigate">
       <RouterLink to="/home" active-class="xiaozhupeiqi">首页</RouterLink> <span>  </span>
       <RouterLink to="/news" active-class="xiaozhupeiqi">新闻</RouterLink> <span>  </span>
-      <RouterLink to="/about" active-class="xiaozhupeiqi">关于</RouterLink>
+      <RouterLink :to="{path:'/about'}" active-class="xiaozhupeiqi">关于</RouterLink>
       </div>
         <div class="main-content">
-      <RouterView />
+      <RouterView />   
         </div>
     </div>
 </template>

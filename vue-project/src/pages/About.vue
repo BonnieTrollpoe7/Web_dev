@@ -4,7 +4,19 @@
   </div>
 </template>
 
-<script setup lang="ts" name="About">
+<script setup lang="ts">
+import { onUnmounted, onMounted } from 'vue';
+  defineOptions({
+  name: 'About'
+})
+
+  onMounted(() => {
+    console.log('About 页面挂载完成');
+  });
+
+  onUnmounted(() => {
+    console.log('About 页面卸载');
+  });
 
 </script>
 

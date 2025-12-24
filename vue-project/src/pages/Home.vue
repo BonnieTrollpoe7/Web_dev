@@ -4,7 +4,18 @@
   </div>
 </template>
 
-<script setup lang="ts" name="Home">
+<script setup lang="ts">
+import { onMounted } from 'vue';
+
+  defineOptions({
+  name: 'Home'
+})
+
+onMounted (() => { setInterval(() => {
+    console.log('欢迎来到尚硅谷Vue3课程直播间');
+  }, 3000);
+  console.log('Home 页面挂载完成');
+});
 
 </script>
 
